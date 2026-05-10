@@ -1,0 +1,319 @@
+{
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "VacationRental",
+    "name": "Avesolita/Tropical Nature Guesthouse/8k Nat'l Park",
+    "description": "Avesolita (little sunbird) is a tropical nature guesthouse surrounded by protected forest near the coast. Designed for mature travelers (25+) seeking a calm, comfortable stay, the house features open common areas, forest views, outdoor living spaces, 2 full indoor/outdoor kitchens, open-air, hot-water showers, AC bedrooms, Smart TVs, fast Wi-Fi, and space for up to 10 guests. Base pricing includes 4 guests; additional guest fees apply after 4.",
+    "url": "https://my-costa-rica-casa.holidayfuture.com/listings/519728",
+    "image": [
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-ehZadWvLrbsUIDC7P93e9ZaUwu46PJpizdkga3R1Zag-69fd3779c1d60",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-hRv5TLpZGGZGerZ3Mb--XqOryEgYsNlEeLFk5As5vdJk-69fd3778a2786",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-L1gJH3YZpHdTlN0CMfut4--mqXcguW1F8QD4iylZwaXY-69fd377783a9f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-dc-AmFyp-xixuBsShGSFIVKtdwSu2l5nJmRZhCw1S9c-69fd377671959",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-sjJhzgUrrnEzf7AZa2uaA64Ps3bBWai2lZB9t493dog-69fd377562dbe",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-aT7sJ--kOJLAmJ6KOwILtQ3ZMG9jO4Ej--zBY4pLx20aw-69fd376449ac9",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-CYRZyLmu4CI5u5u3tjtUEop-2V-NLGrcLGGbYhjnmlc-69fd3d3602379",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-FQglpJxRoFY1LZFFxRjQqJ--NkAKk8YgnmIJHq5gLywQ-69fd375f3eb7a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-WuAIrt0zUB9PhG5daE7lM5CxkqL1a74bBGdvtV6vWmk-69fd3d36c136a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728--d1hQHoy-Xt5fhBCAkQW8rxILcN7IrfwsrlRg--HIAM4-69fd37613d7fa",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-hqvuNWGaK4KkowhgwbIXq0kQ0gqiNV478sfRGHnFqQQ-69fd37625d395",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-1U-Hzdkt0Vt8v6ZIP-VFe4xAgNsaClTzWXe7xeMf12g-69fd37633b4e3",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-dyrn0TqWQWYwJ7rp79mxaSfwYZq23THYzWuyXfEwVt8-69fd37657617b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-N8J6LmpNdFGKS-XQBotBgj--cQOTy04vrRtqPzLzJ4tA-69fd37666c06c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-yVzs-REj4RF6e--dKWrtml0g45SnHGU5niSL2IFx6wlM-69fd3d37797c4",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-sAMtWeh22ZCwax1-iBSDGcx5oAmLy47Nz8IrtHymm3w-69fd37712b68a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-4mFq8IVAKRdU3kU8JHTDVGYIjgMwIWcJUcxMbhC1BSU-69fd3d3cefd37",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-Aty1a6o5wQnvfaqnF-zXS2KsiKIq3iLJ5zm--pagP--nM-69fd3773acc58",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-Jl9GWrO4--ORO0LpBNWb0XKFf5pmpS--g1x5vIdqq--nKM-69fd3d3c2ff1b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-8IZi8FWlOWHbaPbqiFO1iOGW3zK88HO7U18SBrmagcA-69fd3d3b4c7db",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-FMxYh3-yNFL2la-Jhaw2TQZ--dw2m2Cnmb15--Wm7-fnU-69fd376ded72b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-oumUWuESNPi0dw9uiqCYdboTODCXuzzDCMlK54D8loo-69fd376c6e187",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-0wPOT3smm9FQAGP2BNue8JQtPgwhJgiljO1F88H6fcU-69fd3d38726dd",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-MRF-7rhtSFQguZ5yDxq9--hQ7ggPmLSm36Zv4CLDO6Tg-69fd3d3a79015",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-RVnfOmLlZlbIChACJDT7CDSHmP3DiGls0thh57jKFC0-69fd4612b024a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728--OXS6UyrQQ67--PStrRmidiXPGu-u--lLpYcSNuxmNCVQ-69fd3d3988b59",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-LNA2FQWfdfocgRI5xgA9ryJ5Klb-ZfLICMosIpCYGLU-69fd375212ac6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-V8tiNyHRglEebliPSWumZ5dgweE-aaa9QWp22ye5OQ0-69fd3751548b3",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-DdYWETwqdvu--3uqYhLX0FiEcHm3ZJUaGrEyefzFPvD0-69fd375075c2b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-SGkXoqgU--UWJzR0krDAOPM9Bvrd7vxA-iTpFCDvUu0o-69fd374f9ebdd",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-NZYkvklSP1W1jvdljvgpyq1kw3gpOMIMs--vkqGCRF-E-69fd374ea6705",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-gt8xdVX8iONWZcqnU0ZCHjsVKJ3K5zT56bZKNq3vyNI-69fd374da643e",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-ZAGNEAcoKYP2-W6M09KadX25xo8xk7YpKhTtjP-x3vE-69fd374be9f26",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-QGXtA-agxJTeTSzPE9bVlVsVa--lYR--G59DYiNba1qoo-69fd374b307bc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-56Q1-AXQLXfOo4pN719Sv8BQHOqQptYTYxqnRyxuFik-69fd374a43e04",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-OghP-UqZTl-Za6G9YAwaO8OUD9Vwjnfh2Gq3aPvJ4vM-69fd374940783",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-eObM38zIKrKYvxAUGPtJYYV8ixQSK7HLZu4qYfTf9ps-69fd37486a1c4",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-2YZR4P2prcmOFHDttoeSO---iB0hk6ACZw--0uLe9MUhw-69fd374780772",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-cPztHz0Q9x1ab1jfjkeihkh3--6iuUzwCvyGHYF4vLzc-69fd374cc6375",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-J74y3jErew5vRlHJDQS90Pv14IOdNJMqyEbz94-5Jg8-69fd3753d7963",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-PN0lmTMzQrWEmirJ9Pe6M-rDERTriboqQBTP-urLKVg-69fd3752ed302",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-iKu5usdnLIc2cZpSXO-r8PWtxFpBwZklD--gXoz9EPDQ-69fd375d650a2",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-6GHWRCuUiHrGodGAabOhYlRcNCebtPbmxKb3zDi-qzc-69fd375c40a01",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-W-eAOvP8t9V6d7yK5LbaI13VWySFtWBSKyqDaym4HfM-69fd3d354bb86",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-wBirCsuLcUJw----DwyNnSfz-x37cX2NlaaQhyCzz7EDI-69fd375aa44d5",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-4l7NpKuOdSVu9zfecah0z8x9GyeSRPFbPGy4ArWmrYY-69fd3759ab0f0",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-ksAIeYbAilTWd7rVa0BSSGHPBvIs0yocZSn7iL4kbSE-69fd3758cada6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-9APof66w-ovOqZZjOvLjhNVhXeEDLhH5hejsV9KExVc-69fd375823df8",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-YkyvAsr9TFfB8LgmISUDqmuFrAWDgBiX-XZep5--XouI-69fd3757420a0",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-xP09QFCkRpppb5c4Fu8oXx7DSEhbkt2CujTgzTHf-10-69fd37563cb4a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-9yIeqSN----cP9EPCKiFkS3FDv5hRVrtP037wXbrh1pNc-69fd3755651d5",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-OwTYrKwZFgOFwMdfktNbHyH1gk--8nFLEJ3YaweXrvp0-69fd37548fc5b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-wS3a0dUTbr-mLdkjZp3SxylSZ1OAwswKBCFCWRUp9CA-69fd373b636fc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-3Bgpvg9A9WqD99-nk0vl9--FRDUQbRPoho352lsILkXk-69fd373c41ee6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-Z5wK2yVFmzDZ0LUFoCO648dNb--P4Tvn873EIy2ZOcQU-69fd373d2052e",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728--7qRJ9waG0r604tlZ2kfGs-hppXRTI4BPL6rvbH1jkE-69fd373e03cc4",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728--ijbG4wI4hnK15KbXWmXc7MhlYvFdGUTOC2va2--DJpE-69fd373ece427",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-S--MmdOr9nlJ60F-4mgvD0JsAnqedNEv62eqLTs4rXag-69fd373fb17be",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-xW3A3oFLY4AFr6ULt-AtGKrafQP5-YbuEwBraPcKnfE-69fd37406b703",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-ShBW-86OWROV85OvIOq5u20t9HvvvzDHah8tDTQ2MVc-69fd3741dd37b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-oE-hC47bo3xhBtLivE6zax9LBZYSY--KrQfSyqoNEs4w-69fd3742c2f46",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-H4HnpdETGzDh0X13fgmqTU6Xwe1qdeSMzubP70kY88E-69fd37438ab3d",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-cJojFoQ2DqCIBI3PFbKuZS2yLkJtEb5CXQEhKjRuBpw-69fd37446dc1b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-GGH--ORRcWq0HVxW3yV128bB77tSHidgMK89a--p2kxsQ-69fd37453c381",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-GkPalpYLqONY4IcsFDUCs9nGfrTJFJeg--e2wnkeNmBA-69fd374610c73",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-2TK3Y36NB1z1znZE1fzMQrzAwQCfy--mDkGYnAM8I-A8-69fd3746c488b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-r-1I3I7FHXSPiY01lBJxt6NBMAPlkyKqRIQUNaLxcr4-69fd37412cf7e",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-REk8xlDYfnEuFRqkauA-hGl6WrcegHtx5XiaRYMLiI8-69fd37342a598",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-BRgfZeNhaf62IkDAKB74j30Uq3M9xKkZv--fAosB3ASs-69fd3731ba4ec",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-5qAXzY5nQRZwcuB-lXB2Zojaw7xTS-tl0R3a-LVg--wY-69fd373279804",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-cNiG--v--xkC8KkhMRTGiLKFWZ1gz--PNIpLR5HWQAyuTk-69fd37334d99f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-6Iej03g3JN4V1uqztiZozaPYbba8QwcZ3cT48ymAqI8-69fd3734f0d18",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-xdvTAPcsJkqkFuuRM0apjDZD2jg654p--EYUZvaCzRN8-69fd3735bf310",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728---pc6wEJ1-PcyHcO43y6XKy-ueD--4qkDFt0a3Q7wuNRo-69fd37378518c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-zoFm-aNDd-cLrVZevOJSLGrvq6ZhD8vDDmIr5Zy4omM-69fd37383ecaa",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-6itFTLAcVm-tM1vNa5MwTMA1ME-MPyESNToIetaVTyU-69fd373937ac5",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-OVDKi--XZ2TOGAY6S9CPaa55QCcbW5--CarlKY5Hfiyx4-69fd3739cea1e",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-EERmpmJmJRuX3zaCWACexZlcu8gfDUuoxgdD9sUs8fA-69fd373ab6eec",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-iww0oBXqvRCTKJljgcNdwv6TuF91H5XW3xwKkJF9TKs-69fd3736bc2ba",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-ImE60OjcCodgWgagdM3A9UsdJpn401W8wgnRfRRGXy4-69fd373101495",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-zT2YwNoBN4dNNZswXQ0ZEnu9Wsvog6QX-4YpUGyipRo-69fd373034150",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-tCBnSfVYlpXTrBr5gQDcQo5-lEPTqdgmlY4OlU-ztVU-69fd372f509a3",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-t8toSJ4vAPk--LAYK0--hg-BBT5LFReeWYLrIG68gFz--k-69fd372e5c5bc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-bmeugK91Me3JE5dJqJYhzfAaD5xDvSfoZXKg8X4--tIw-69fd372a4dd51",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-uMuKEJ0mn0Ui5PRaqewiH-c--Ld--zYmHUSIpDtUtbRlk-69fd372b2a0ea",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-DTBd--n88vQnwfVmnuNLAv-7fLnHLz9ZgikBTZgr4ugs-69fd372be3242",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-Rh02xywzhA9iKvAA1r8zFELHlNmTD7VDsjsdbRCG2U8-69fd372d1787b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-u5QwWKfjpQ5FoMvJczFxa6nZHPa47eq52mhm3Cfuzxc-69fd3d343eab9",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728--PFivbn6CJUqRciRFbAL8SFunu9WKc5458rMUENpO4A-69fd372941eec",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-rc67M9ZYJuLkRHg1QtosfEUGJ7SuB6XyC7--1dCv7lkQ-69fd37286f5ed",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-519728-pJ6G0ZZ5H--ceTPnNvC7YRLzkOuA1mOmq0wMF5hY8EUc-69fd3727d91b1"
+    ],
+    "address": {
+      "addressLocality": "Quepos",
+      "addressCountry": "Costa Rica"
+    },
+    "containsPlace": {
+      "@type": "Accommodation",
+      "occupancy": 10,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air conditioning"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Internet"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wireless"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "TV"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "First aid kit"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Essentials"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Shampoo"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hangers"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Iron"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Linens"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor grill"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Toaster"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Microwave"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee/tea maker"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen utensils"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Stove"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Refrigerator"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Garden or backyard"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hot water"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private entrance"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Extra pillows and blankets"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cooking basics"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Room darkening shades"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Luggage dropoff allowed"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dining table"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor furniture"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cleaning products"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Body soap"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conditioner"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Clothing storage"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Drying rack for clothing"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Ceiling fan"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Barbeque utensils"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Blender"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Freezer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Rice maker"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wine glasses"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hammock"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hair Dryer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Electric kettle"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Portable fans"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor kitchen"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fire Extinguisher"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Balcony"
+        }
+      ]
+    },
+    "identifier": 519728,
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 9.44294022,
+      "longitude": -84.15937524
+    },
+    "review": [],
+    "offers": {
+      "@type": "Offer",
+      "price": 85,
+      "priceCurrency": "USD",
+      "url": "https://my-costa-rica-casa.holidayfuture.com/listings/519728"
+    }
+  },
+  "extra": {
+    "page_title": "Avesolita/Tropical Nature Guesthouse/8k Nat&#x27;l Park",
+    "currency": "USD",
+    "checkInTimeStart": 15,
+    "checkOutTime": 10
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "VacationRental",
+    "name": "Big 3BR/2BA in Quepos, 5k to Nat'l Park & Beaches",
+    "description": "🌟 Why Guests Love This Home:\n\n• Spacious – 3BR & 2BA with open living areas, ideal for families & groups\n\n• Central – 5 km to Manuel Antonio National Park, 1 km to Quepos town, shops, restaurants, farmers' market & famed Marina Pez Vela \n\n• Adventure ready – close to eco tours, zip lining, sportfishing, and nature excursions\n\n• Modern comfort – fully equipped kitchen, large bedrooms with quiet A/C & smart TV\n\nBook now and enjoy comfort and convenience, just minutes from tropical adventures!\n\nPlease note that our rate already includes Costa Rica's 13% VAT (IVA).\n\nAll new appliances, furniture, TV, beds, and amenities, with everything you need for a comfortable stay.\n\nPrivate, safe community.\n\nWe are less than 5 minutes from busy Quepos town but away from its bustle, noise, traffic, and crowds, and only 15 minutes from the main road that leads to gorgeous Manuel Antonio.\n\nSports-fishing, boating & whale-watching enthusiasts! We are a straight shot to the famous Pez Marina, located 5 minutes outside of Quepos town!\n\nWe're in a perfect location for those who want to be close to the marina for early-morning starts, but just outside the town center so that you can relax in a peaceful spot at the end of an adventurous day without a long drive.\n\nWe are less than 5 minutes from the bustling town of Quepos, yet away from its noise, traffic, and crowds, and only 15 minutes from the main road leading to the gorgeous Manuel Antonio.\n\nSports-fishing, boating & whale-watching enthusiasts! We are a straight shot to the famous Pez Marina, located 5 minutes outside of Quepos town!\n\nOur guests have our entire home and laundry facilities to themselves, as well as free parking (for ONE car) in our private carport.\n\nIn addition to your attentive and available co-host, we are delighted to include FREE concierge service for our guests.\n\nOur guests will be contacted by our concierge before their trip to receive detailed pre-travel instructions, ensuring a more efficient check-in.\n\nOur guests may reach out to the host at any time if they need assistance with anything in the house or have any questions/requests during their stay.\n\nOur little community is located on the main road that leads into and out of the bustling town of Quepos, about 2.2 km from Quepos Center and roughly 3 km to Hwy 34, which leads to Jaco/San Jose in one direction and Dominical/Uvita in the other.\n\nWe are a very safe community, combining friendly permanent residents and vacation rentals that welcome visitors from around the world.\n\nThere is on-site, free parking for residents and visitors, and buses, taxis, and Ubers regularly travel the road in front of our community throughout the day (taxis and Ubers continue running during the night).\n\n*Please be aware that our home is not set up for hosting children under the age of 9.\n\nPlease note that we have private carport parking, but only for ONE car. \n\nHowever, our home has everything you need for a comfortable stay despite the 'rustic' look of our in-progress surroundings.\n\nWe appreciate your patience during our community's growing pains!",
+    "url": "https://my-costa-rica-casa.holidayfuture.com/listings/385043",
+    "image": [
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-Du8tSkhfzBm2D6BWIlquSKIhuAkJci03N5d--Cf0QOW8-68e85151ebe0f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-yHqyf36tQx6TpbgyR4n6iYVa4yqBvhTKjDW54vu7u--0-68e827927160c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-srkg4cDfkhyzNkqj2ouj1BCaWElDE0D3QlJk6sGJhiw-68e80a53b4672",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-qL9ZwRUTKJPDZJ4JeZPHCBYDDMDNXUm1rGLIDDgWWDo-68e80a523e923",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-1BwA15YQYBr4f3sYE-1H8-HpmNet4Pbsvh31VTaw-eY-68e827915a7bc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-155erajj1TAYjCf90EZTqakr1xqHLa-yRI02XijLHZY-68e80a4f180e1",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043--328wn6gEZBmUQozylO6rNGo4aZGW90DQubDGE6qEmY-68e82790204f5",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-UIO1z5ddl5kIva6nMzyvDxqv6ST7urx6VKhVU1Z4usc-68e83d1bbdfe1",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-l0D0BHVkla9ABmygUC3pcd4J8xwYTN7--9d5XDzZS3A0-68e80a4a04575",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-msWPI9eDEM1drfO3YoRDJrDPLkBLn0cgAdsohR5USuI-68e80a485afbd",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-8AlseRYtfFp7r3VF4xZ7PN5r--z62Lkbo--NYOjVEr0j0-68e8278ea6143",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-VkPRZrDbVEKwiU0SS1JdI-QA8ObA3WuHn1LYPMohI9w-68e80a4660773",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-qy--GjT60ot2aJhJzg3YTwMzchzEiEpyiReU--v20wlTA-68e80a44e3caa",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-rHm66oS92uQE8FHV4Arl9HhKi41XVQ7nSQaOSDq7NvE-68e80a436b14f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-6eGwpVtoJpf3-1--LqSnr5bbYv56HUD00coUOSPF89uA-68e8515099ae7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-jTLVk7--WeR-d7mHu1po--PceIYYI-ITviQP2J2jPSLDA-68e80a3fd3871",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-YoQIhKL5Myv5oojWBf0TXTNZzZHvrioAD87jBuZZTgc-68e80a3ed60cf",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-oj-CE---zqK8GTt3uUBgfIUgAFMF4XYaeatl7cZm70KQ-68e80a3d9f676",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-JRjukePAtmsfoCIo2b8IeQ2CezTF63OKU22-QUA0sOM-68e80a3c6033f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-8kAeBXSuhpLI9nXaeE--NcgdXckc7KsygFp8uVt1Wrw8-68e80a3ac7267",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-vyixCbkd5--cJh5lD--mGBTLzUA9dyadQBsMvunXbiGeE-68e80a3928887",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-rNolFMdc73SAgE--QmfWwlt96ghAlXYiJdchlbNQtzUA-68e80a3792db3",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-4--nrqK--wtMEf9hstNpHtxedRBs9dHSORgySFRm--B--DU-68e80a35c032a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-LiBaTYEGk22ZOatyKaJHLdT0xhb--mc7bFGcmfMZ3JjU-68e80a345eb6c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-FnHRPNcf4kN3GQsouRHyzr--3gsi2m7O4XIf5aAd3694-68e8278c6e904",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-KISf4vsHAXE8gEXmO5-I0ZQ03g6xwGwY-sxM8rjpAVs-68e83d19e6fd7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-IwRDr0G3Jx5RdPzxOMvi0vCT87OKS04zloqtOrNcCkc-68e80a316d559",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-gd4JcZa2QJEC4sOizxQEpBZ3UyE6vXhksFBq-2AH1TU-68e80a2e811d7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-LrUECfcSTpKAS98MU8yIhgk88NyS8dX9H0ECTAPBLWA-68e80a2c7945c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-MMKmfJXek4i4df01tHTiGK45OuFKvbzOb7tVRRpTBpY-68e80a2b14f17",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-oBzNtEr6Si-ftdh6GdPpFaBlPf8uifiHuduIdEK1JGw-68e80a29e37bc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-385043-cr--ciwFBR--3q-uS2447a9KWxQzUnYWvZXxifQKUVhGA-68e8278a58fb1"
+    ],
+    "address": {
+      "addressLocality": "Quepos",
+      "addressCountry": "Costa Rica"
+    },
+    "containsPlace": {
+      "@type": "Accommodation",
+      "occupancy": 6,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air conditioning"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Washing Machine"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dryer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Internet"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wireless"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "TV"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "First aid kit"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Essentials"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Shampoo"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Linens"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Toaster"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Microwave"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee/tea maker"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen utensils"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Stove"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Refrigerator"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hot water"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Extra pillows and blankets"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cooking basics"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Room darkening shades"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Luggage dropoff allowed"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Long term stays allowed"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cleaning before checkout"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dining table"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cleaning products"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Body soap"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conditioner"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Clothing storage"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Ceiling fan"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Blender"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Freezer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wine glasses"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Oven"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smoke detector"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Carbon Monoxide Detector"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fire Extinguisher"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Street parking"
+        }
+      ]
+    },
+    "identifier": 385043,
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 9.74895137,
+      "longitude": -83.75335156
+    },
+    "review": [],
+    "offers": {
+      "@type": "Offer",
+      "price": 119,
+      "priceCurrency": "USD",
+      "url": "https://my-costa-rica-casa.holidayfuture.com/listings/385043"
+    }
+  },
+  "extra": {
+    "page_title": "Big 3BR/2BA in Quepos, 5k to Nat&#x27;l Park &amp; Beaches",
+    "currency": "USD",
+    "checkInTimeStart": 15,
+    "checkOutTime": 10
+  }
+}

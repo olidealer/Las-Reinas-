@@ -1,0 +1,301 @@
+{
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "VacationRental",
+    "name": "Queen Loft/Adult Shared Stay/Tropical Forest Views",
+    "description": "Airy queen loft bed above a shared living room space, with a cozy nook area.\n\nWelcoming guesthouse for mature travelers (25+) in a calm, social setting.\n\nPrice is based on 1 guest. A small additional fee applies for a second person.\n\nEnjoy indoor/outdoor kitchens, open-air dining,  a patio, and hammock hangouts in a respectful, social setting.\n\n👉 Booking for a group? See our other beds:\nairbnb.com/h/avequeen\nairbnb.com/h/canopy\nairbnb.com/h/avebunk1\nairbnb.com/h/avetopbunk\n\nAvesolita (little sunbird) is a shared guesthouse surrounded by pristine tropical forest and nature views, designed for mature travelers (25+) seeking a calm, social stay.\n\nThe base price is for one guest; an additional fee applies for a second guest.\n\nEnjoy indoor/outdoor kitchens, open-air dining, a spacious patio, and hammock hangouts in a respectful, social setting.\n\nThe home features two shared, fully-equipped indoor and outdoor kitchens with all amenities needed to prepare meals, along with ample counter spaces for food prep and communal cooking.\n\nThe living area includes a dining table, kitchen island seating, a large smart television for shared viewing, powerful fans, high ceilings, and fast Wi-Fi.\n\nThe open-air dining areas are exceptional, and the outdoor kitchen is a true highlight. Thoughtfully designed so early risers can prepare meals without disturbing those inside, it offers the best of both worlds — fully equipped amenities paired with sweeping jungle vistas. The covered dining and patio spaces allow guests to enjoy the outdoors comfortably in any weather, with a dedicated hammock area for relaxing and taking in the views.\n\nThe home includes shared bathroom facilities, along with 2 additional outdoor bathrooms and 2 private hot-water showers, each fully enclosed with doors. \n\nAdditional amenities include free secure parking, bicycles available with a refundable deposit, and laundry service upon request.\n\nOTHER DETAILS TO NOTE:\n\n👉 All guests are required to read and acknowledge this information before arrival.\n\nTo protect our property, our private community, and other guests, please do not allow unauthorized visitors anywhere on the property or in the home.\n\nAll guests staying at our guesthouse must provide a photo ID, and we will require the full names of all adults staying with us, not just the booker's name.\n\n🚫 STRICT NO-SMOKING/NO-VAPING POLICY\nThis is a smoke-free shared home.\nSmoking/vaping is not permitted anywhere inside the home, in sleeping areas, bathrooms, shared spaces, outdoor kitchens, patios, balconies, or anywhere on the property.\n\nSmoke odors cling to hair, skin, clothing, and fabrics and can transfer into mattresses, linens, and shared spaces, where they are extremely difficult to remove and affect other guests. \n\nIf a guest is seen smoking or vaping, or leaves clear evidence such as cigarette butts, ash, burn marks, smoke, or vape odor in their assigned sleeping area, or smoke-damaged linens/fabrics, the reservation may be canceled without refund, and a minimum $250 deep-cleaning fee may be charged.\n\nThis rule protects all guests, especially those who are sensitive or allergic to smoke or vaping chemicals.\n\nIMPORTANT NOTE: Our home was designed to be a shared guest home for mature travelers when not privately booked. When shared, we expect all guests to treat one another with respect, maintain cleanliness in shared areas, and contribute to a welcoming and comfortable atmosphere. \n\nDisruptive, inappropriate, or intrusive behavior toward other guests will not be tolerated.\nPlease read and agree to our guest house rules and community guidelines.\n\nAbout our area:\nWe are surrounded by tropical forest and plants, which are home to many kinds of animals, including insects.\n\nThese little creatures can squeeze under any door or window if they want to, so please keep your space tidy, wipe up crumbs, don't leave food out, and don't let the trash bin get too full, or you will attract unwanted guests.\n\nCosta Rica has a microclimate.\nThe weather can be hot and humid one minute and then powerful rainstorms the next.\nWe cannot control the weather.\n\nPower outages are common during the wet season, and we have no control over them and can't predict when they will occur.\n\nPlease reach out if anything needs attention during your stay or if you have any questions. Letting us know while you're here helps us take care of it right away.",
+    "url": "https://my-costa-rica-casa.holidayfuture.com/listings/512135",
+    "image": [
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-mANh6nfIPCxX0VIcc7h9RWbeC4SlzNW-obgjWR5F3KM-69e9a8112857c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-loNBOJdp1OCoRV9MuG5gohdsYU2Dh79oQXkQalaaFpI-69e9a0d5ac235",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-AVPu2o-kI8GpgXqHXNLxc79p7CffgTz2DcUkHyHPufU-69e9a81038af7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135--WC0HZc3TZVk4x--yVgDd-PIHqiv8yKKlSolhg8glRIE-69e9a0d3df104",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-dUiN2HEGeRUvCrmkBdM5rsOLD3TpTVjo46pQDrJ--0Gg-69e9a0d30b516",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-jHqRbnGsGPf255aXLd--ee9TEXILSZ3fLhWlD3Wq8fNw-69e9a80f41bd8",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-entVXpS0Ye7--KraWZ7Uh9wxQyWALfQAermt8U-nsJZ0-69e9a0d181446",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-v-e5qR6tQKMSQ6LtCBPfKzgm89JXrCUXxLyfJfXy-N0-69e9a0d092bf7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-lLOsL6pK-TMgjdAn6G6iZu3TZ4C--H--QjYchO85m3XdY-69e9a80e4c037",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-oBPo3vwvJHBklVUlpqiSbb6LOYF0eJB--ugZqKHOG96I-69e9a0cf6b461",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-r0uzAzwCP7D557sm-cPBg--YhhBZ7UAOybn1onF64geU-69e9a0ce99d8e",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-3ndSdAJP8Q--xw9Jnmt4aMj6c--rYsNc4aNfwmaDgARAo-69e9a0cdc876f",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-vuh7wwuQUDL5NKmQAnhscfPaPbh1XhSxvNwD6o85o34-69e9a0ccd0d29",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-vKXPdkTMHr5OSnyATlXTGIay0--A-BPVy5s4NlyG4d3M-69e9a0cbe72f7",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-0metiuDPDMtnFaCESraru--nFpDqk2arrpqnX56SeaKY-69e9a0cb0e4f6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-CtiiexJYcLmdL3LEelgBcMrjkKNUH5b4-6nGcrO8vog-69e9a0ca19b9b",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-FdamcpRyR--2-KojbcXZbQpNwBTQTzn9CSd7uhUbowHs-69e9a0c9121ca",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-5KjuiI6m1EqJPhd9N9R8aKzKHg1E4Wy6Ac9Ccd46qxI-69e9a0c802c0c",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-iwpkWZStku2AWAeqkNGd1hE5GMCTV--L5EmtsYIfNxAY-69e9a0c715d65",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-lo5WGVWqo2sofHR4sdcixyZZMQLKRfu9N4sdNeabRVc-69e9a80d65418",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-OOw---Y3pCTCWv2PfSaPZfzP3d9Dtij179I9vzcBVTZ8-69e9a80c3bc93",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-Gf8ZzczCnn38WtzA8--RX64i4Opt00Jb4ajb4GAM3-Ik-69e9a0c4ec059",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-fsi5x1WhwHcVO8oP57xlps8JFu3NebsFLP2HmqA-GXo-69e9a0c42c122",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135---Nssj4uZk9Akpj5Nl65BHzH75EGuvgGPqt4JqnUieVQ-69e9a80b53bb8",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-yfkSNRTuPVriuwBUl5zcN6ELB5Sb-yHCljVuXEMoHwc-69e9a0b8014fc",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-p1hhOVR2S-uHGLfBw0sF6iVZJrJCXdSig6yRefVLu4k-69e9a0afcd5f6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-Rr5m01EAM1lg7ROhwQWWSNjCYr6R5hU7X7fkHyXzUZw-69e9a804671e8",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-2cDNVHmCpS4KnIZWPQT15MSD7TfIUtnOTK--1XSK9lc8-69e9aeeddc721",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-c5HSW6CyYdxgHrbF--bjlDZxmhfIqBBY9yBl5LJ1mji0-69e9aeeeefd04",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-x--oAztYfuHqunOgdLzLjHzbncKBJSKSEo6XZn1UUjlc-69e9aeefddf26",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-Oh3aMNHvDDRnA-pFMl8ExqM1D4NKuXhYJJvCCKL9juI-69e9a8062925d",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-o9wtiPaHMaeuIX4--CwaLlqgNS2OZPVoRghyzmdR-Ne8-69e9a0b410ea6",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-PqnypOOeoYhtcBedempNTXMdjMMKTm3-IoYjvgsgTIU-69e9a8072490a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-vo6TiFZzrAW7Gpm1Vwb38gtAzu29f9lv57tW-zEH8z0-69e9a0b6507a0",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-NJ8zqNcNNc5lT--BOfoGj0vgUKxR-HOIOqUpFfqEe5-8-69e9a80814c95",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-Va6huX5Insl8c5fdvCKXaZpgIna4TRBOTnGUtG2QNYE-69e9a0b919b63",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-km5rHa29m6pp08Erk9-kn7kHBKiIs9lacWs4--Ty4T6U-69e9a0ba51d5a",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-GmofrSMEbqphb9tmAgrEWkHS8G5MH-AWAEqF0uyz--oU-69e9a0bb8d383",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-qP7NutJv-B0F78Ep9Je7vFWpxONmgiJc9DbE0sIxiuU-69e9a0bcc44a0",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135--EbJF--9yu6ftFjnYxMwFxt9IKfXJkjaulY3OjmPRHjM-69e9a80946037",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-hUAolsGhMsWAJXPL2rQh2RyN6w5cJUWlnkF3-CLJaTU-69e9a0be93d57",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-RJzn--ydvhmZD2lvjOEaQdRVQIrdgT8JwDMFF7GDSFjE-69e9a0bfd7078",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-JxsjtwoeUXh0EMYeIpAIoppFQaO1npHa2AZLKSd1ZBc-69e9a0c0f2854",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-z3QDXo28UaZz9PbgCRcxLrK8torfTcipgtf-tIsWdFg-69e9a80a1ae41",
+      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/141781-512135-NawY2aG1gAqQpIqVqiMMHJ88BIBODYIspGV73NL-M5g-69e9a0c335d67"
+    ],
+    "address": {
+      "addressLocality": "Quepos",
+      "addressCountry": "Costa Rica"
+    },
+    "containsPlace": {
+      "@type": "Accommodation",
+      "occupancy": 2,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air conditioning"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Washing Machine"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Internet"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wireless"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "TV"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Free parking"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "First aid kit"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Essentials"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Shampoo"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hangers"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Iron"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Linens"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor grill"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Toaster"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Microwave"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee/tea maker"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen utensils"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Stove"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Refrigerator"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Garden or backyard"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Single level home"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hot water"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private entrance"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Extra pillows and blankets"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cooking basics"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Room darkening shades"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Luggage dropoff allowed"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cleaning before checkout"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dining table"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor furniture"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Cleaning products"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Body soap"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Conditioner"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Shower gel"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Clothing storage"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Drying rack for clothing"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Ceiling fan"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Barbeque utensils"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Blender"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coffee"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Freezer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Rice maker"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wine glasses"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hammock"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hair Dryer"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Electric kettle"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Laundromat"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Board games"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Portable fans"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Baking sheet"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor kitchen"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fire Extinguisher"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Balcony"
+        }
+      ]
+    },
+    "identifier": 512135,
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 9.4385375,
+      "longitude": -84.1633854
+    },
+    "review": [],
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "USD",
+      "url": "https://my-costa-rica-casa.holidayfuture.com/listings/512135"
+    }
+  },
+  "extra": {
+    "page_title": "Queen Loft/Adult Shared Stay/Tropical Forest Views",
+    "currency": "USD",
+    "checkInTimeStart": 15,
+    "checkOutTime": 10
+  }
+}
